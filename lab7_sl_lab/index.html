@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scripting Languages Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+
+    <main class="quiz-container glass-panel">
+        <header>
+            <h1>Scripting Languages Quiz</h1>
+        </header>
+
+        <section id="quiz-screen" class="screen">
+            <div id="questions-container">
+                <!-- All questions will be injected here dynamically -->
+            </div>
+
+            <div class="actions" style="display: flex; gap: 10px; width: 100%;">
+                <button id="next-btn" class="btn secondary-btn btn-large hidden">Next Question</button>
+                <button id="submit-btn" class="btn primary-btn btn-large hidden">Submit Quiz</button>
+            </div>
+
+        </section>
+
+        <section id="result-screen" class="screen hidden">
+            <h2>Quiz Completed! 🎉</h2>
+            <div class="score-card">
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="score-total">/ 10</span>
+                </div>
+                <p id="score-message">Great job!</p>
+            </div>
+            <button id="restart-btn" class="btn primary-btn btn-large">Restart Quiz</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
